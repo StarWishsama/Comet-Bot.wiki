@@ -1,1 +1,1 @@
-Welcome to the Comet-Bot wiki!
+欢迎来到 Comet Wiki!
