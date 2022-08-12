@@ -4,7 +4,7 @@
 
 目前仅支持以下数据迁移：
 - 用户数据 (users.json)
-- GitHub 仓库订阅数据 (repos.json)
+- GitHub 仓库订阅数据 (repos.yml)
 
 在复制时，请确保对应数据文件的名称与上面一致。启动新 Comet 即可自动完成迁移。
 
