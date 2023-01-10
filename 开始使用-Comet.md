@@ -28,7 +28,11 @@ GitHub Actions 总是提供全量 Comet，包含了所有组件。
 1. 在任意位置解压 Comet, 并在这个位置下打开终端
 2. 输入 `java -jar comet-console.jar`
 3. 启动 Comet
+4. 输入 /login 登录指定平台账号 (QQ, Telegram)
+5. 提示登录成功后, 在机器人加入的群内发送 /help 就可开始了解 Comet 的各项功能了
 
 得益于 Comet 的模块化设计，Comet 支持多个 IM 平台的同时服务。
+
 Comet-Console 本体并不提供任何 IM 平台的服务，需要安装 Comet 组件。
+
 查阅此处了解更多：[Comet 组件](https://github.com/StarWishsama/Comet-Bot/wiki/Comet-%E7%BB%84%E4%BB%B6)
