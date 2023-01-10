@@ -2,7 +2,9 @@
 Comet 是一款支持多 IM 平台的机器人，目前主要支持 QQ、Telegram 两大平台。
 Comet 使用 Kotlin + Java **17** 开发，因此在使用前**必须**安装 Java 环境。
 
-## 下载 Comet
+## 使用 Comet
+
+### 直接下载使用
 Comet 目前处于重构开发阶段，目前提供两种方式供下载：
 
 1. GitHub Actions
@@ -32,7 +34,13 @@ GitHub Actions 总是提供全量 Comet，包含了所有组件。
 5. 提示登录成功后, 在机器人加入的群内发送 /help 就可开始了解 Comet 的各项功能了
 
 得益于 Comet 的模块化设计，Comet 支持多个 IM 平台的同时服务。
-
-Comet-Console 本体并不提供任何 IM 平台的服务，需要安装 Comet 组件。
-
+但 Comet-Console 本体并不提供任何 IM 平台的服务，需要安装 Comet 组件。
 查阅此处了解更多：[Comet 组件](https://github.com/StarWishsama/Comet-Bot/wiki/Comet-%E7%BB%84%E4%BB%B6)
+
+### 使用 Docker (实验性)
+Comet 现在支持在 Docker 容器中运行。
+
+可以使用 `docker pull noraincity/comet-bot` 或是 `docker pull ghcr.io/starwishsama/comet-bot:latest` 获取每日推送的最新镜像。
+
+请注意：在容器中运行的 Comet 并不支持以普通方式输入命令，需要配置好 WebAPI 操作。
+且无法支持完成 Mirai 后续验证码操作，需要预先映射好相关文件以备登录。
